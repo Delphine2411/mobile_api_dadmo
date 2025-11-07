@@ -1,0 +1,10 @@
+{
+  "user_created": "Utilisateur créé avec succès.",
+  "invalid_credentials": "Identifiants invalides.",
+  "missing_fields": "Certains champs sont manquants.",
+  "internal_error": "Une erreur interne s'est produite. Veuillez réessayer.",
+  "unauthorized": "Accès non autorisé.",
+  "forbidden": "Vous n'avez pas la permission d'effectuer cette action.",
+  "maintenance": "Le service est actuellement en maintenance.",
+  "update_required": "Une mise à jour de l'application est requise."
+}

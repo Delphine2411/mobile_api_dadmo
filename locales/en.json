@@ -1,0 +1,10 @@
+{
+  "user_created": "User created successfully.",
+  "invalid_credentials": "Invalid credentials.",
+  "missing_fields": "Some required fields are missing.",
+  "internal_error": "An internal error occurred. Please try again.",
+  "unauthorized": "Unauthorized access.",
+  "forbidden": "You don't have permission to perform this action.",
+  "maintenance": "The service is currently under maintenance.",
+  "update_required": "An app update is required."
+}
